@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Live Weather Dashboard</h2>
+
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city name (e.g. Delhi)">
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <p id="errorMsg" class="error"></p>
+
+    <!-- Current Weather Card -->
+    <div id="weatherCard" class="weather-card hidden">
+      <h3 id="cityName"></h3>
+      <div class="main-info">
+        <span id="weatherIcon" class="icon"></span>
+        <span id="temperature" class="temp"></span>
+      </div>
+      <p id="condition"></p>
+      <p id="windSpeed"></p>
+    </div>
+
+    <!-- 5-Day Forecast -->
+    <div id="forecastSection" class="forecast-section hidden">
+      <h4>5-Day Forecast</h4>
+      <div id="forecastGrid" class="forecast-grid"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
